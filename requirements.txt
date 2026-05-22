@@ -1,0 +1,7 @@
+torch>=2.6.0
+opacus>=1.6.0
+scikit-learn
+pandas
+numpy
+matplotlib
+kagglehub
